@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 25282560,
+  "archive_sha256": "fcadb0f495c2a928a978584eb123f49b8ba2a84de8a20ccb2791b93e8e2acc81",
+  "builder": "id71_coseb_local.py",
+  "files": [
+    {
+      "bytes": 25269249,
+      "path": "coseb_daily.nc",
+      "sha256": "33bb95108b060496c44fbb82af69d7a8d6f56b15cf410008d2308259efe222aa"
+    },
+    {
+      "bytes": 528,
+      "path": "process.py",
+      "sha256": "e388fd1aba12354372577420845a5a38623de469b4412e99af7e7b438bb78342"
+    },
+    {
+      "bytes": 648,
+      "path": "report.md",
+      "sha256": "528146c28a3a54fc9e137de8414f0b340b1cbe74282b5d74ab3fb717e4740204"
+    },
+    {
+      "bytes": 2084,
+      "path": "summary.png",
+      "sha256": "2a04d4f56f23c63b206e892ebf38bba6be3c28bdffbcbec9556713542a3d9e04"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/id71_coseb_local_v03"
+}

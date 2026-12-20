@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 13137920,
+  "archive_sha256": "bcc611048af3def09f30250c34b3eb32864e148f45f6718d636775418be49161",
+  "builder": "gome2b_monthly_total_ozone.py",
+  "files": [
+    {
+      "bytes": 1035,
+      "path": "build_product.py",
+      "sha256": "2b6a64805fbc9a44220b34d87a1065f9fae991048f6fe511735d96da7923f730"
+    },
+    {
+      "bytes": 1032,
+      "path": "methodology.md",
+      "sha256": "cd768ed82dffebb7a529d0a30c043fb84f1cb2474399f67804ef86dd36479626"
+    },
+    {
+      "bytes": 12468728,
+      "path": "monthly_ozone.nc",
+      "sha256": "f0eb892777c4c958b15d77ce93e16171e9ae26ef1d28b07a52dcd6c18801d47d"
+    },
+    {
+      "bytes": 655458,
+      "path": "representative.png",
+      "sha256": "0dcb2f25f51bd919e3b55fdba9bc2ba82fe23e852da0863ce3a8fb04b191c332"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/gome2b_monthly_total_ozone_v03"
+}

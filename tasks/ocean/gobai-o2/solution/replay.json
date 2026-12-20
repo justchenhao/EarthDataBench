@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 22046720,
+  "archive_sha256": "7bff1a68535e48668329fac36de11e9a6d0b66fd04479832ea8b85220ae10716",
+  "builder": "gobai_o2.py",
+  "files": [
+    {
+      "bytes": 2255,
+      "path": "build_product.py",
+      "sha256": "7aba75f743839ecb501e87e44296b6f51d26e09a26e7b4b498fadbfa18298684"
+    },
+    {
+      "bytes": 22017808,
+      "path": "gobai_o2_2021.nc",
+      "sha256": "969a399c991a505b551303e779bb86067da4c065d538fa27fc5219bd6da26a24"
+    },
+    {
+      "bytes": 2200,
+      "path": "methodology.md",
+      "sha256": "3d5cbc2d7d18e3855ea16ac3133008509af26825a29aacdb8a989abafd94eee4"
+    },
+    {
+      "bytes": 13841,
+      "path": "representative.png",
+      "sha256": "8f92a66cb094a14adab040cb7cb9ef643439c46d7095f508c080c0f6771e8349"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ocean/gobai_o2_v04"
+}

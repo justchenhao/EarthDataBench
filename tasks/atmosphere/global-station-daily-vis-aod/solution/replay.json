@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 1249280,
+  "archive_sha256": "68cf9a73854499d24d89c7a31b1633909a2d8261d2868bc0f26d715dd9be3736",
+  "builder": "global_station_daily_vis_aod.py",
+  "files": [
+    {
+      "bytes": 253,
+      "path": "methodology.md",
+      "sha256": "10e4f84c420561623f087713c40b236b9ca7b8f3c3630c8bf15a7d8fcce4624a"
+    },
+    {
+      "bytes": 70274,
+      "path": "representative.png",
+      "sha256": "35b858a2e5ce41cec11509dcb25b752203ba6afe0383fad0a25d5ac84a0daadb"
+    },
+    {
+      "bytes": 1172284,
+      "path": "vis_aod_daily.nc",
+      "sha256": "949b38215f164b222785d3e56316db3120076d4e0e8069df899acfa6f577103d"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/global_station_daily_vis_aod"
+}

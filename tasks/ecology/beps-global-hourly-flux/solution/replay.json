@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 1454080,
+  "archive_sha256": "077a7db1f6b412d52f87402c779fb77e3302dcdd00e2c618bbf50aba185882d5",
+  "builder": "beps_global_hourly_flux.py",
+  "files": [
+    {
+      "bytes": 584,
+      "path": "build_product.py",
+      "sha256": "81f7d4efd44153a5e291ad245ec838c98186ba902505dde0320dde2a38534d05"
+    },
+    {
+      "bytes": 1223205,
+      "path": "hourly_flux.nc",
+      "sha256": "977c4508f796de22ebd944be405a3effc8a60ac09859e602633996e8ec419c87"
+    },
+    {
+      "bytes": 747,
+      "path": "methodology.md",
+      "sha256": "8956ca64690194056d7b9ca3b13adadc828905fc5847cd58b4353e70fa178ce4"
+    },
+    {
+      "bytes": 217547,
+      "path": "representative.png",
+      "sha256": "3c505833d6ff41d56c8ccaa6c6aecb17fdc2994241404e452fd9595757175ac5"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/beps_global_hourly_flux_v08"
+}

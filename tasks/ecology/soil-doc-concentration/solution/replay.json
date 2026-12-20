@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 105912320,
+  "archive_sha256": "55a1fbede89e27ba379f799cc7867b3ddeab772bd115cf19981734b2f130660e",
+  "builder": "soil_doc_concentration.py",
+  "files": [
+    {
+      "bytes": 127825,
+      "path": "doc_prediction_overview.png",
+      "sha256": "79a842713faf96535906faeda17535f47d9f0ed4679bd862279467b6b4e1057c"
+    },
+    {
+      "bytes": 552,
+      "path": "method.json",
+      "sha256": "02048b81a5ba635dbfe22fd00847af5a2dce6d6f9a5c9fe00613328dcf106aa0"
+    },
+    {
+      "bytes": 105778781,
+      "path": "soil_doc_prediction.nc",
+      "sha256": "bea5390ab3da6efaa687e2dac2a0d9d36b64659555025abdde976bafc166b034"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/soil_doc_concentration_v07"
+}

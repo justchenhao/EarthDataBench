@@ -1,0 +1,40 @@
+{
+  "archive_bytes": 20480,
+  "archive_sha256": "c07868968cce5d975318d24b0f880278caeb9311894c95b8fdfe03779c4d086a",
+  "builder": "geofon_energy_magnitude_catalog.py",
+  "files": [
+    {
+      "bytes": 500,
+      "path": "build_product.py",
+      "sha256": "d3be18c955a38a2e79fd94ff03e9b9de58ad1615c05decc63904805f4dd08634"
+    },
+    {
+      "bytes": 1122,
+      "path": "energy-magnitude.csv",
+      "sha256": "b59a41c8a02427b56450e219c71e762c08decc12786309befacf9bc6b8d21fef"
+    },
+    {
+      "bytes": 647,
+      "path": "methodology.md",
+      "sha256": "532e353043084e3959a052932e7ee7fafb3fbc9447840b5d803b62c0e56abe9c"
+    },
+    {
+      "bytes": 500,
+      "path": "provenance.json",
+      "sha256": "1c14e6d45e9097c72b3c4b64c1eb8c6cc72dbb9bcbc037697d55b429118a5f60"
+    },
+    {
+      "bytes": 6835,
+      "path": "representative.png",
+      "sha256": "b0c86344a10aeb5419ee6f9df616bf6237233dc03bb7da5d64fcaf4e1afcbd90"
+    },
+    {
+      "bytes": 5590,
+      "path": "station-energy-magnitude.csv",
+      "sha256": "d2554c411d242f94328145371db064b002818bf7b8d2fa9872260a2e76c21454"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "solid_earth/geofon_energy_magnitude_catalog_v11"
+}

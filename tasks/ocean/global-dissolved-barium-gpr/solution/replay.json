@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 89579520,
+  "archive_sha256": "546e799f6f959dd997f22cdc895b6c39056ba1797b6e7bc334d68428391ab315",
+  "builder": "global_dissolved_barium_gpr.py",
+  "files": [
+    {
+      "bytes": 603,
+      "path": "build_product.py",
+      "sha256": "1b93b041ecc01b69a6a327fbe8470c9ee2a7d3741e080e4e00642ca1908ad7a1"
+    },
+    {
+      "bytes": 772,
+      "path": "methodology.md",
+      "sha256": "e66dc847f9c00f0ed73f5056c03b2b958413004d8824ca59557e0df300d7b424"
+    },
+    {
+      "bytes": 88999103,
+      "path": "product.parquet",
+      "sha256": "1317d301214d876597af83a4d6969ca9df06b86c9e59e567f47e47a27e6535f2"
+    },
+    {
+      "bytes": 566800,
+      "path": "representative.png",
+      "sha256": "dfbc83669d34187ccf1c0857a3a0c8fba4911d77b17d649d69056ce93362c52d"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ocean/global_dissolved_barium_gpr_v11"
+}

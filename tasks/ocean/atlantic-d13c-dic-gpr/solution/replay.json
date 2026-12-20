@@ -1,0 +1,40 @@
+{
+  "archive_bytes": 18851840,
+  "archive_sha256": "6cc3b11febf5d1cd6df368a8f4b9ccdf7ba2c0a06216120b30c186130cfcddd8",
+  "builder": "atlantic_d13c_dic_gpr.py",
+  "files": [
+    {
+      "bytes": 441,
+      "path": "build_product.py",
+      "sha256": "53d91b607cc2fd6a1cba72515fbcc37259d88e51fb8ad2d2c80d4ed9e46d7867"
+    },
+    {
+      "bytes": 17119857,
+      "path": "climatology.nc",
+      "sha256": "023f7a38a6ccae74c8fbb3f495d32e7fe01c4144d543823ad1f4d6d4a013f8a2"
+    },
+    {
+      "bytes": 726,
+      "path": "methodology.md",
+      "sha256": "660f5fe0d2d5e8196842c86fcfc99badedb8dd3f98eb31d234094b7bc6379b42"
+    },
+    {
+      "bytes": 277964,
+      "path": "qc_observations.csv.gz",
+      "sha256": "184e0d6f44d49c6aee31a3b0c4f195dc43023c40379a4fc891851ae7b4c9fbaf"
+    },
+    {
+      "bytes": 1434390,
+      "path": "reconstructed_points.csv.gz",
+      "sha256": "3f3168f7223713bedac9d326108980d4a98509b0316a053e790e384483fdad09"
+    },
+    {
+      "bytes": 6839,
+      "path": "representative.png",
+      "sha256": "a26566cb6020a702e817bca65d5eb36c8609288b8186b39371f092fd3e1392b0"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ocean/atlantic_d13c_dic_gpr_v03"
+}

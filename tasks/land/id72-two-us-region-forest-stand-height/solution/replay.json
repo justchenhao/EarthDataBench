@@ -1,0 +1,35 @@
+{
+  "archive_bytes": 30853120,
+  "archive_sha256": "4f5c7c86be0162b13c5d6de4efc105499ed7072a668214940d1e22c6f0073ee2",
+  "builder": "id72_two_us_region_forest_stand_height.py",
+  "files": [
+    {
+      "bytes": 13974026,
+      "path": "forest_height_harvard_us.tif",
+      "sha256": "d07ce35e8c0d1eb9eeeaaa46432682d30a6815f86e120c596595ee1c2e8e9b96"
+    },
+    {
+      "bytes": 16174052,
+      "path": "forest_height_howland_us.tif",
+      "sha256": "669d7baf6c89a3f76623b4b5ca71ced6b14cf0c924f312999084e5d7894d64a6"
+    },
+    {
+      "bytes": 697645,
+      "path": "forest_height_overview.png",
+      "sha256": "998bb2964a888c2b5a32021064ee4ff2490d8a7f9d6caf312b5d74c06c847364"
+    },
+    {
+      "bytes": 70,
+      "path": "process.py",
+      "sha256": "fccc2e750c8b2bebb5953c9e63f4c366139abf7b93155dead4243ce597907369"
+    },
+    {
+      "bytes": 62,
+      "path": "report.md",
+      "sha256": "d37bdd4c65bd9f228b5cc3ac6168e37ad3d4f0c37adb829b5c452f0bab87ad28"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/id72_two_us_region_forest_stand_height_v08"
+}

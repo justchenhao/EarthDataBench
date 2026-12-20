@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 921057280,
+  "archive_sha256": "86f6a84a466bdfbba1af044f3b6cf6f391a6221ff06d6b5e8d5b419c9934ae0a",
+  "builder": "twstore_multidecadal_twsa.py",
+  "files": [
+    {
+      "bytes": 920698429,
+      "path": "product/twstore_candidate.nc",
+      "sha256": "662c6ba54452cbf8cb727bc1a3644a1853e280e24dfa2c041b9a0ff2637de465"
+    },
+    {
+      "bytes": 941,
+      "path": "report.md",
+      "sha256": "25dd9b03eea6ef6259f280865848751fe708f2c7b2e2b748e83a01ec09ea2e02"
+    },
+    {
+      "bytes": 349402,
+      "path": "visualization/twstore_validation_overview.png",
+      "sha256": "b69593dfda70b7175c506da195492b788803c49fe7f1d92f0d925d1690d93e99"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "hydrology/twstore_multidecadal_twsa_v05"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 699822080,
+  "archive_sha256": "f2622e4bde3f409fefa13cad6030b96573a2ccfd62963f84476dbe6bb2669933",
+  "builder": "global_daily_xch4.py",
+  "files": [
+    {
+      "bytes": 92,
+      "path": "method_report.md",
+      "sha256": "be3e93fa6b5470cfc2fa1706ec13bb2f2d49a19157cb12034bdc3865f384a140"
+    },
+    {
+      "bytes": 282115,
+      "path": "representative.png",
+      "sha256": "4656fd1f5e948aabb1e486fceed3fc04902e8d4fa308a12c54ff124effd24871"
+    },
+    {
+      "bytes": 94,
+      "path": "run_reconstruction.py",
+      "sha256": "07478f7020393bb489a21dc837d5be52a646bd1aaf523536698ff5c2efdbb26c"
+    },
+    {
+      "bytes": 699527209,
+      "path": "xch4_daily_2019.nc",
+      "sha256": "5d8d74e2b205a1fbab86aae00187520c9fd7dd20586cc0dbaed12cc8f018dcb1"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/global_daily_xch4"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 92160,
+  "archive_sha256": "8db2cf8fc2f08ad3a44703ba7c9f383f6e8c83cdd468d06d6e820cb9a23f6674",
+  "builder": "fluxnet2015_et_benchmark.py",
+  "files": [
+    {
+      "bytes": 77627,
+      "path": "daily_le_prolonged.csv.gz",
+      "sha256": "53e4a646ae2e578acb3ff39d694961fee4c2c7c31d5e9f8fe5dc5aa8c96137d0"
+    },
+    {
+      "bytes": 394,
+      "path": "method.json",
+      "sha256": "2f17ba7b9e31db573d6b9ca069e575fade8e0ceb449fb8e9d317f54e135ec980"
+    },
+    {
+      "bytes": 6386,
+      "path": "representative_daily_le.png",
+      "sha256": "b59877ec64366a79df10e7ebdca1643f91fc1473ab774ecd1073ff268cf97405"
+    },
+    {
+      "bytes": 506,
+      "path": "solution.py",
+      "sha256": "221bf4745b8c8f49383fb1686cd9eef8c6c64e84333b24a5d0a7866bacc24dfe"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "hydrology/fluxnet2015_et_benchmark_v05"
+}

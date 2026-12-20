@@ -1,0 +1,11 @@
+# Codex + OpenAI Responses API. The key comes from OPENAI_API_KEY at runtime.
+model_provider = "openai"
+
+[model_providers.openai]
+name = "OpenAI"
+base_url = "https://api.openai.com/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
+
+[features]
+apps = false

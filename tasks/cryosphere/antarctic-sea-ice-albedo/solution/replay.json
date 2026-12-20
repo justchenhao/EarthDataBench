@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 38502400,
+  "archive_sha256": "aca6cfb01fbcf714380b77ee5a9bc7ef3977194f6f5277e4ed4ab32f82fad342",
+  "builder": "antarctic_sea_ice_albedo.py",
+  "files": [
+    {
+      "bytes": 38301892,
+      "path": "antarctic_sea_ice_albedo.nc",
+      "sha256": "156b39748d6e3e29d23485f4461f452d99f39c695830ab7c62e1c0598284e4b3"
+    },
+    {
+      "bytes": 527,
+      "path": "build_product.py",
+      "sha256": "325a55da5b74f445ac4e7240962a1f50352137aaf66583c733628e0613145adc"
+    },
+    {
+      "bytes": 1336,
+      "path": "method_report.md",
+      "sha256": "4b0292ea8fdbecf2a1a1856d731e8ff4cee96ac99788ceacc580a6d9d4516ce2"
+    },
+    {
+      "bytes": 189499,
+      "path": "representative_albedo.png",
+      "sha256": "ac1829ec6b7b406c923abbdd57304ac94b5dae6964703db7fbcce0140806a0ab"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/antarctic_sea_ice_albedo_v10"
+}

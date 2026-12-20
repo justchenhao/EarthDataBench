@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 2478080,
+  "archive_sha256": "b2da4dcef0c9ca193cd7a67b5f9d891d69b7eb810141207a2c320cc0ccd16fad",
+  "builder": "nh_swe_kuhtai.py",
+  "files": [
+    {
+      "bytes": 75,
+      "path": "methodology.md",
+      "sha256": "152f06f602ba9d38f885804eec03f1515f91dd9390d4c00e3038e7d8d755c160"
+    },
+    {
+      "bytes": 2458921,
+      "path": "nh_swe_product.csv.gz",
+      "sha256": "af3a958f9ac57a0c96a5ae19d3428a5bbad24143852ad36cd5350ee01b2c0bf1"
+    },
+    {
+      "bytes": 9085,
+      "path": "representative_swe.png",
+      "sha256": "1ca63cb2de16d2a0f5fe71fddf44d40716ddef38c31113826025f967ffd60554"
+    },
+    {
+      "bytes": 83,
+      "path": "solution.py",
+      "sha256": "6dc8eff07daf66015df25918d19860cfd981cf242097325317fd13e813579911"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/nh_swe_kuhtai_v07"
+}

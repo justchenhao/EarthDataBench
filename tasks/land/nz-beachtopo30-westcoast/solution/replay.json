@@ -1,0 +1,165 @@
+{
+  "archive_bytes": 204800,
+  "archive_sha256": "87b972a90e616e08b5beb00350b7a1ed4d0ba422697145a31ff3c3ec671dd1c0",
+  "builder": "nz_beachtopo30_westcoast.py",
+  "files": [
+    {
+      "bytes": 5811,
+      "path": "NZTM_10km_1310000_4820000.tif",
+      "sha256": "ef46f22720a33d6a1b924dd417ea1cbf6f8605d70f0b64b2b1f68eb5109d3a7e"
+    },
+    {
+      "bytes": 4148,
+      "path": "NZTM_10km_1310000_4830000.tif",
+      "sha256": "a964e0f5a5b071687c55d2316e6fd2faf248b915e344751e078f5cf499de14d7"
+    },
+    {
+      "bytes": 9117,
+      "path": "NZTM_10km_1320000_4830000.tif",
+      "sha256": "8388490392a9f936a0432fd1078cc8562d7872c31a1123b46bacc4a121513d03"
+    },
+    {
+      "bytes": 8474,
+      "path": "NZTM_10km_1330000_4830000.tif",
+      "sha256": "dc22b9dd640709ac4ade6fea83bfc59d3d631d8c0266c4aa074236c9c60e526e"
+    },
+    {
+      "bytes": 2768,
+      "path": "NZTM_10km_1340000_4830000.tif",
+      "sha256": "fe7e39c352d2c1e5c45b1c2d44bed67124936d0ac0e767516bc1c669e2ad7976"
+    },
+    {
+      "bytes": 5108,
+      "path": "NZTM_10km_1340000_4840000.tif",
+      "sha256": "098f6f66217add60dc2b8e0a61a161e15c54e90131300ac366ec8f41b7a5e2a0"
+    },
+    {
+      "bytes": 3175,
+      "path": "NZTM_10km_1350000_4840000.tif",
+      "sha256": "61c8a1887aaf90ef01fd5285f6a27ef0e51ace6ba7bb8579560b1d41fa01009b"
+    },
+    {
+      "bytes": 8008,
+      "path": "NZTM_10km_1350000_4850000.tif",
+      "sha256": "0bc5c3c23b14584627d53163bc167c69dbed315f2770cf0a00ded89b45361cee"
+    },
+    {
+      "bytes": 10685,
+      "path": "NZTM_10km_1350000_4860000.tif",
+      "sha256": "2c6ddbe835a5220dba5945e391c8d7e0ba1e8f747f90bcd72a95fd811a82ab27"
+    },
+    {
+      "bytes": 3943,
+      "path": "NZTM_10km_1360000_4860000.tif",
+      "sha256": "66c8816bb8b1540f5b4e9b1b381645d7d32243aa2a09b5c99f6dd6b5294a4922"
+    },
+    {
+      "bytes": 3730,
+      "path": "NZTM_10km_1360000_4870000.tif",
+      "sha256": "d71d6d5cc0e4e6e785431a6651525636d2162bb658d50bd94757008276cdfda7"
+    },
+    {
+      "bytes": 5906,
+      "path": "NZTM_10km_1370000_4870000.tif",
+      "sha256": "07bfa73b5dd824263b63462bfa7e61a861440624852843d5a10691ff3e71d32e"
+    },
+    {
+      "bytes": 3795,
+      "path": "NZTM_10km_1370000_4880000.tif",
+      "sha256": "6cfd19d2833b2fcd11b45b6ac745707b8e43f92ad9da5d6d6a732d192ac566a2"
+    },
+    {
+      "bytes": 3015,
+      "path": "NZTM_10km_1380000_4880000.tif",
+      "sha256": "4a2b838d4e7b09ad4505e2d9e5d235fbb866bf7bb1e8f8ed1008e304dafcba08"
+    },
+    {
+      "bytes": 11794,
+      "path": "NZTM_10km_1380000_4890000.tif",
+      "sha256": "809af6a29513121c7ffc4b21783a749583179f4e6ce7c952b2fabaf81786a5de"
+    },
+    {
+      "bytes": 5515,
+      "path": "NZTM_10km_1400000_4910000.tif",
+      "sha256": "cab88f0dcac43ca0a29e06470eb4c4bdc88adc93db428646b377fa069a4f996e"
+    },
+    {
+      "bytes": 5023,
+      "path": "NZTM_10km_1410000_4910000.tif",
+      "sha256": "6a837b809f1207e97b640db1c115d142597c1a89028dc735707fd668036704d3"
+    },
+    {
+      "bytes": 3676,
+      "path": "NZTM_10km_1410000_4920000.tif",
+      "sha256": "2a51a1197cee0f9dc516861c7d1795c14b75247ca1d0861ec1ae2e86a0aa8c07"
+    },
+    {
+      "bytes": 7812,
+      "path": "NZTM_10km_1410000_4930000.tif",
+      "sha256": "8076fcc93471b8ed5ce30b9ce6c3231c672756980c2350fc09e56c15dc74fcd6"
+    },
+    {
+      "bytes": 4485,
+      "path": "NZTM_10km_1420000_4910000.tif",
+      "sha256": "6ba09aaeb5709ccf5c3ef043888f2cc269ddf7db9080d2fc865ca1538f156fc7"
+    },
+    {
+      "bytes": 11281,
+      "path": "NZTM_10km_1420000_4920000.tif",
+      "sha256": "5707c33d6395a0bca0e9732a5235b8c2ab82814a9b9f64dad57455dee205a48f"
+    },
+    {
+      "bytes": 6041,
+      "path": "NZTM_10km_1420000_4950000.tif",
+      "sha256": "4b50f1cfa22b1493e518c5a5c46536891fa7688267c532f8a86ee10f143de224"
+    },
+    {
+      "bytes": 6344,
+      "path": "NZTM_10km_1420000_4960000.tif",
+      "sha256": "10fed094b9fc61420e78e3075368038db6f220eb1edbb86a2488d17d35fcf266"
+    },
+    {
+      "bytes": 3909,
+      "path": "NZTM_10km_1420000_4970000.tif",
+      "sha256": "f40441928628996b7ad2cbad4db5ae5c0098b0a2fe50379177beefb407481378"
+    },
+    {
+      "bytes": 3331,
+      "path": "NZTM_10km_1420000_4980000.tif",
+      "sha256": "3a7d848876a9e1f47aefaed718c4daa9a8f7c3a33f8482f871b53470105823a3"
+    },
+    {
+      "bytes": 4030,
+      "path": "NZTM_10km_1430000_4960000.tif",
+      "sha256": "ea14577f8167ef6c5e7c5e4a4beef66e2db33a7755f3b5d9f3e5fa556c4b9783"
+    },
+    {
+      "bytes": 5876,
+      "path": "NZTM_10km_1430000_4970000.tif",
+      "sha256": "28a15e322abfb451e15ffa95e466f1710c9c6370de2f8c475ddfec7ee9bbfb0b"
+    },
+    {
+      "bytes": 5435,
+      "path": "NZTM_10km_1430000_4980000.tif",
+      "sha256": "8a850cb0f0af4071e3a1be307700175d7e240445ff28265ee4f77027b56fc038"
+    },
+    {
+      "bytes": 7288,
+      "path": "NZTM_10km_1430000_4990000.tif",
+      "sha256": "e9c80a4512ad1ef77124e469dc0ce4a3101ee39c33a38759e407b44dde5ea3d4"
+    },
+    {
+      "bytes": 5520,
+      "path": "figure_reconstruction.png",
+      "sha256": "b724c1e344478f47aabf5e49e2b25ae20d10b5672c1eadc2a066de56d7b22743"
+    },
+    {
+      "bytes": 1338,
+      "path": "run_report.json",
+      "sha256": "286935b1875e6e7e59b89b916d7afb9304a5368e1b52bc28eb80e5b661bf8fba"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/nz_beachtopo30_westcoast_v07"
+}

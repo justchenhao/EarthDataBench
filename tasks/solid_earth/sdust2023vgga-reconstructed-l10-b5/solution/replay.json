@@ -1,0 +1,35 @@
+{
+  "archive_bytes": 8038400,
+  "archive_sha256": "815f3f41c9e255dc58b8f51aa5e5b0690f4517d1155c25e94f495d48daa7760f",
+  "builder": "sdust2023vgga_reconstructed_l10_b5.py",
+  "files": [
+    {
+      "bytes": 6921,
+      "path": "process_data.py",
+      "sha256": "8f6d279c34c736978dd5e6d8ef17ae7185acd8bd0def534f7d191fb582c44dfb"
+    },
+    {
+      "bytes": 787,
+      "path": "provenance.json",
+      "sha256": "bf97cbb62e9269b6ce1bac67451541173a7d32866f1c49086c56d948c6ef520e"
+    },
+    {
+      "bytes": 590,
+      "path": "report.md",
+      "sha256": "e67db408a6d94269f3f3c86432b42937b79193126983c5f217b59149bd927472"
+    },
+    {
+      "bytes": 560018,
+      "path": "validation_overview.png",
+      "sha256": "cf9cda67deefc21d2c30ee44e59f3579e5fdb94831929a8cb2af0f4e3caf9c78"
+    },
+    {
+      "bytes": 7455477,
+      "path": "vgga_product.nc",
+      "sha256": "f8ff9c5ffe522ceb7fa028c6cf883f4f9173e9ae74d080158440b03f259a44a5"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "solid_earth/sdust2023vgga_reconstructed_l10_b5_v17"
+}

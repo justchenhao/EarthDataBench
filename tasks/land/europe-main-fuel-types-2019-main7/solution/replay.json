@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 1628160,
+  "archive_sha256": "aad8a48c1028ba66613b0568a75d62ac404f44802542abccda566d6c42fd8de9",
+  "builder": "europe_main_fuel_types_2019_main7.py",
+  "files": [
+    {
+      "bytes": 1099248,
+      "path": "fuel_main7.tif",
+      "sha256": "2e94386e37e008e561e5c23dc7b40e22f49a68c411f637f4d496b17b48fb1a2d"
+    },
+    {
+      "bytes": 516469,
+      "path": "fuel_main7_preview.png",
+      "sha256": "0fc11cabe322265e9befba23ec53f2b784b93b3c7d3a1132a4457901851c3819"
+    },
+    {
+      "bytes": 576,
+      "path": "produce_product.py",
+      "sha256": "bb11131d32fac15d9096c8e33b45987811b80ff7d6c14d26c8466978da441459"
+    },
+    {
+      "bytes": 618,
+      "path": "report.md",
+      "sha256": "d8831fb36a160a553db4e2d131a492c381e73ca7be9bd34fdce1f84ffd4543cf"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/europe_main_fuel_types_2019_main7_v02"
+}

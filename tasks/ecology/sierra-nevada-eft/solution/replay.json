@@ -1,0 +1,35 @@
+{
+  "archive_bytes": 7434240,
+  "archive_sha256": "7b6c0a02ada200fa0682563f6856c5fa1de157a0ab7778e63314d1b2832a643f",
+  "builder": "sierra_nevada_eft.py",
+  "files": [
+    {
+      "bytes": 168,
+      "path": "build_product.py",
+      "sha256": "28483a6ff1ebbaac909ac0582a60da7f866e23b681a8c5d954d898c6ec027948"
+    },
+    {
+      "bytes": 299,
+      "path": "methodology.md",
+      "sha256": "6d9bafd8a6a1b7611b9eac35320cdc72ffcc55b0bf342e405d33a555c90acc7e"
+    },
+    {
+      "bytes": 15413,
+      "path": "representative.png",
+      "sha256": "b0af408aed32445b9d9f19c89debf5706a3f5054a6c39d3e82a99313a857248b"
+    },
+    {
+      "bytes": 7407384,
+      "path": "sierra_nevada_eft.npz",
+      "sha256": "aa55f242a46231db7254256c4d4bff6479481b84efcae48ff941e64d8e881c31"
+    },
+    {
+      "bytes": 205,
+      "path": "thresholds.json",
+      "sha256": "d331d08224b179f6a3d4e30092f1c554b20e47d45647637b84c5a76881ca0fd1"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/sierra_nevada_eft_v09"
+}

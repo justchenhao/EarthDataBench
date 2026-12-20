@@ -1,0 +1,35 @@
+{
+  "archive_bytes": 901120,
+  "archive_sha256": "44ed2ac26436dbdee09e134d48ea4489c3a59159b6762d522a5b068b47480d27",
+  "builder": "hust_grace2024_paper_evaluation.py",
+  "files": [
+    {
+      "bytes": 702601,
+      "path": "degree_spectrum.csv",
+      "sha256": "261771ffd6020ba60238b5f103946722c14b71ce5abcf3f4a91e14415b91a34c"
+    },
+    {
+      "bytes": 18714,
+      "path": "low_degree_monthly.csv",
+      "sha256": "e21c530caab2a59b882dc3407424f82c9d503800ca15abf70ccf8e6dd828f430"
+    },
+    {
+      "bytes": 166633,
+      "path": "low_degree_validation.png",
+      "sha256": "997f5a269c3509fc93b41d1ff6d266c9fe71d948e81ac2f2b77e0c72e62b8cd5"
+    },
+    {
+      "bytes": 234,
+      "path": "method.json",
+      "sha256": "ef1f4b30de56eb7bb6c0a94136c22d6333914dd41adc826749a3a017e47495f4"
+    },
+    {
+      "bytes": 72,
+      "path": "solution.py",
+      "sha256": "b1e11387ad51d9c4b7a151110cf81991ba1540ba92ba23df13c0eae43454b356"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "solid_earth/hust_grace2024_paper_evaluation_v24"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 11571200,
+  "archive_sha256": "4a1eafbebbdde5da9b271619ce30fbbf27ce090835dbb32b25196acb26be4c3a",
+  "builder": "soc_turnover_time.py",
+  "files": [
+    {
+      "bytes": 446,
+      "path": "build_product.py",
+      "sha256": "ee5805dff686756a9e80c786aaa536462cd861c93cebf278c7c33433a0b7d97d"
+    },
+    {
+      "bytes": 517,
+      "path": "methodology.md",
+      "sha256": "efd9222e05fb50a5eace0d146d64da1153ed3f409a5359a20f9f8993f46c7917"
+    },
+    {
+      "bytes": 12281,
+      "path": "representative.png",
+      "sha256": "c563be630b4f1c9ec8b5904f65ca3518d13074b5f3e851e41b8f136e0e3f56bc"
+    },
+    {
+      "bytes": 11549116,
+      "path": "soc_turnover_time.nc",
+      "sha256": "77c8edac2e03ec1979fccb149e961fece968829f76331796d33f4f6693e532bf"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/soc_turnover_time_v06"
+}

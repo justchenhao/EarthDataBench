@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 51200,
+  "archive_sha256": "379a7dd999ee36783228837fbc287f63d45ac5f74a21ce5b3d8b7a0cfa5a93d6",
+  "builder": "camele_ivd_et.py",
+  "files": [
+    {
+      "bytes": 35793,
+      "path": "fused_et.nc",
+      "sha256": "6de87452b70bdb5acc8237e91db19620848e9a54f2cbe937cb6afaedbd32077f"
+    },
+    {
+      "bytes": 93,
+      "path": "processing.py",
+      "sha256": "a8a6ded555d4a4fc38ca890aaea1164ca387f3ded649e5e8dd7cbab63ee38cfc"
+    },
+    {
+      "bytes": 42,
+      "path": "report.md",
+      "sha256": "a5e92122f3eec82f79766283d749fe5d8bfc9645d7ed49c88e28d7cae4517070"
+    },
+    {
+      "bytes": 3265,
+      "path": "representative_et.png",
+      "sha256": "d1d9371587578e9c7d67a7ada1c634f3c6263b63e3e1fea3a8bc4562256fe1f2"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "hydrology/camele_ivd_et_v04"
+}

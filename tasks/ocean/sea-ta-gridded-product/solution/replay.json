@@ -1,0 +1,50 @@
+{
+  "archive_bytes": 92569600,
+  "archive_sha256": "a2e62cc12139613f5824a18a120b3084027e75d093c7367585d34367ded31219",
+  "builder": "sea_ta_gridded_product.py",
+  "files": [
+    {
+      "bytes": 11013,
+      "path": "BATS_pred.csv",
+      "sha256": "30f11988626bb6fabefe41fa1b41d11a57420d86c5e898411ec0c685753c3a35"
+    },
+    {
+      "bytes": 10703,
+      "path": "HOT_pred.csv",
+      "sha256": "5f0e64aa4b8c9b2a1aa363409e249346402f089efd76244073eec196de366f2b"
+    },
+    {
+      "bytes": 3395,
+      "path": "Irminger_pred.csv",
+      "sha256": "5ed38cbc579af0c8dd45587507928ef5d0d93405ba36f7a57e44d281195ae76b"
+    },
+    {
+      "bytes": 80306,
+      "path": "fig_mean_ta_map.png",
+      "sha256": "d750331de09af138ed8a65e63a5ef1244353b51d2c4af6bf48e35147b099f901"
+    },
+    {
+      "bytes": 1219,
+      "path": "report.md",
+      "sha256": "3f6e00a179b5c7f9f4cd1aaa2b65b670e91a38e77cb93e69e8e6eed964fd87e6"
+    },
+    {
+      "bytes": 525,
+      "path": "src/build_product.py",
+      "sha256": "993dad2aae2489cf4c540b2b2fcc0d4faedaa60a44342b374d37e471b1c1f32f"
+    },
+    {
+      "bytes": 92445227,
+      "path": "ta_monthly_gridded.nc",
+      "sha256": "232bdce69b3351947d435b2571bf7a1564b3f895c0bff83944aac4893cca898c"
+    },
+    {
+      "bytes": 55,
+      "path": "test_set.csv",
+      "sha256": "ac109302e9d496c77f3f790b4752cf929f8ca7b0a64efe79061c2e362df9d73b"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ocean/sea_ta_gridded_product_v01"
+}

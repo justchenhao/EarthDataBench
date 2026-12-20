@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 133120,
+  "archive_sha256": "eb46157c44e826affc3d109d1c0e3dbc0b28a3802de92a538564beb43ab1963a",
+  "builder": "visea_nrt_et.py",
+  "files": [
+    {
+      "bytes": 19325,
+      "path": "processing_report.json",
+      "sha256": "523e50320a1514faa8510af0dd7e64021d7f88e5a1936e7e2661c5ef2a8ba6ca"
+    },
+    {
+      "bytes": 71451,
+      "path": "representative_et.png",
+      "sha256": "febcd3111cfb9eee8813f00eb7f818986dc878901a4eeb797527d7cc3b552301"
+    },
+    {
+      "bytes": 30726,
+      "path": "solution.py",
+      "sha256": "b0bf9cb180b25715d72795c79f5c94584e40f8eb3ec8b751c4b0013a32111764"
+    },
+    {
+      "bytes": 3592,
+      "path": "visea_et.nc",
+      "sha256": "bed40aab2ab90ed88cb13b1ecffc8156a30c09ab2d3416fa91740a32b1aa39c9"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "hydrology/visea_nrt_et_v06"
+}

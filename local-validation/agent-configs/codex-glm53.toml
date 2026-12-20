@@ -1,0 +1,11 @@
+# Codex + GLM-5.3 through Z.AI Responses; secret comes from OPENAI_API_KEY.
+model_provider = "zai"
+
+[model_providers.zai]
+name = "Z.AI GLM"
+base_url = "https://open.bigmodel.cn/api/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
+
+[features]
+apps = false

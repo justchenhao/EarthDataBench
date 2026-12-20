@@ -1,0 +1,9 @@
+EarthDataBench
+Copyright 2026 EarthDataBench authors
+
+This repository contains original task definitions, prompts, conversion and
+validation tools, and documentation for EarthDataBench.
+
+The Apache License 2.0 applies to original code and documentation in this
+repository. Scientific datasets, papers, models, and other third-party materials
+retain their original licenses; see THIRD_PARTY_LICENSES.md and per-case manifests.

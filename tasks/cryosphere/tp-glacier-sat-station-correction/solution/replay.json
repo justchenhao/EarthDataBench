@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 20480,
+  "archive_sha256": "1d8e9a67d4775d096a7792be49e39e63464a5511a2be9d4a64f410764bf03aa5",
+  "builder": "tp_glacier_sat_station_correction.py",
+  "files": [
+    {
+      "bytes": 2084,
+      "path": "method_report.md",
+      "sha256": "d04019022815765207cbbda6966d8c17b90367eba78b68aa9b31cce82d9b7805"
+    },
+    {
+      "bytes": 6389,
+      "path": "representative_sat.png",
+      "sha256": "422af6b7395ea4e87e13b6fba09de548772904a47ed91d4932a08032af1812b8"
+    },
+    {
+      "bytes": 2241,
+      "path": "sat_201901.tif",
+      "sha256": "1583defb62669e4c002c73a5381b480af904a24aa2ce225ba04128c9dbc4f2c4"
+    },
+    {
+      "bytes": 2298,
+      "path": "sat_201907.tif",
+      "sha256": "e19969cd123b51fc626170a5adfd9705c07ca83a80ac67c33e45d62fda8505fa"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/tp_glacier_sat_station_correction_v13"
+}

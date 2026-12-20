@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 3092480,
+  "archive_sha256": "1891af3f331bdc7821ab9a66c68660c95498f0aef54f9ecb1b85603fa4e9e59c",
+  "builder": "cugb2023grad_raw_tensor_reconstruction.py",
+  "files": [
+    {
+      "bytes": 1813,
+      "path": "report.md",
+      "sha256": "e79e0898b57ff77c01785225526b80199280b9e7b50dd81d5d66a65ac5fa41c6"
+    },
+    {
+      "bytes": 902391,
+      "path": "representative.png",
+      "sha256": "843a9550389bf9affc5697b2ec7a9bfdcb4d55b2be95956b6555ecced045f2e6"
+    },
+    {
+      "bytes": 2182171,
+      "path": "tensor.nc",
+      "sha256": "bceed24f13a8d4077ebc62cd7781c64ffb732673e37358d48cc183e0fc2e5c5d"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "solid_earth/cugb2023grad_raw_tensor_reconstruction_v14"
+}

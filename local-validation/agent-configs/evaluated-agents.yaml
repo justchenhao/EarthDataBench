@@ -1,0 +1,206 @@
+schema_version: earthdatabench.evaluated-agents.v1
+
+source:
+  paper: EarthDataBench, ICLR 2027
+  tasks: 40
+  configurations: 17
+  models: 11
+
+# These are the paper's evaluated configurations. Provider availability is not
+# implied. Supply credentials and endpoints appropriate for your account.
+defaults:
+  setting: base
+  agent_version: "0.167.0"
+  reasoning_effort: medium
+
+configurations:
+  - id: codex-gpt-6-astra
+    harness: Codex
+    agent: codex
+    model: GPT-6-Astra
+    model_id: gpt-6-astra
+    effort: medium
+    result_sets: 3
+    score: 35.5
+    provider_config: codex-openai.toml
+    alternate_provider_config: codex-tokenplan.toml
+    provider_note: Official OpenAI account must offer gpt-6-astra.
+
+  - id: codex-gpt-6-luna
+    harness: Codex
+    agent: codex
+    model: GPT-6-Luna
+    model_id: gpt-6-luna
+    effort: medium
+    result_sets: 1
+    score: 27.0
+    provider_config: codex-openai.toml
+    alternate_provider_config: codex-tokenplan.toml
+    provider_note: Official OpenAI account must offer gpt-6-luna.
+
+  - id: codex-gpt-56-sol
+    harness: Codex
+    agent: codex
+    model: GPT-5.6-Sol
+    model_id: gpt-5.6-sol
+    effort: medium
+    result_sets: 1
+    score: 28.5
+    provider_config: codex-openai.toml
+    provider_note: Official OpenAI account must offer gpt-5.6-sol.
+
+  - id: codex-glm-53
+    harness: Codex
+    agent: codex
+    model: GLM-5.3
+    model_id: glm-5.3
+    effort: high
+    result_sets: 3
+    score: 34.2
+    provider_config: codex-glm53.toml
+    alternate_provider_config: codex-tokenplan.toml
+    provider_note: Z.AI Responses endpoint and a compatible API key.
+
+  - id: codex-glm-53-flash
+    harness: Codex
+    agent: codex
+    model: GLM-5.3-Flash
+    model_id: glm-5.3-flash
+    effort: high
+    result_sets: 1
+    score: 29.0
+    provider_config: codex-glm53.toml
+    provider_note: Z.AI Responses endpoint and a compatible API key.
+
+  - id: codex-glm-5-turbo
+    harness: Codex
+    agent: codex
+    model: GLM-5-Turbo
+    model_id: glm-5-turbo
+    effort: default
+    result_sets: 1
+    score: 28.0
+    provider_config: codex-glm53.toml
+    provider_note: Z.AI Responses endpoint and a compatible API key.
+
+  - id: codex-deepseek-41-flash
+    harness: Codex
+    agent: codex
+    model: DeepSeek-V4.1-Flash
+    model_id: deepseek-v4.1-flash
+    effort: medium
+    result_sets: 1
+    score: 35.5
+    provider_config: codex-deepseek41flash-tensoris.toml
+    provider_note: Historical evaluation used a Tensoris Responses endpoint.
+
+  - id: codex-deepseek-v4-flash
+    harness: Codex
+    agent: codex
+    model: DeepSeek-V4-Flash
+    model_id: deepseek-v4-flash
+    effort: default
+    result_sets: 1
+    score: 31.5
+    provider_config: null
+    provider_note: Supply an OpenAI-compatible endpoint offering this model.
+
+  - id: codex-qwen-38-27b
+    harness: Codex
+    agent: codex
+    model: Qwen3.8-27B
+    model_id: qwen3.8-27b-fp8
+    effort: medium
+    result_sets: 1
+    score: 24.5
+    provider_config: null
+    provider_note: Paper evaluation used an FP8 endpoint; supply compatible credentials.
+
+  - id: codex-kimi-k31-pro
+    harness: Codex
+    agent: codex
+    model: Kimi K3.1 Pro
+    model_id: kimi-k3.1-pro
+    effort: default
+    result_sets: 3
+    score: 35.5
+    provider_config: null
+    alternate_provider_config: codex-tokenplan.toml
+    provider_note: Supply an OpenAI-compatible endpoint offering this model.
+
+  - id: codex-kimi-k26
+    harness: Codex
+    agent: codex
+    model: Kimi K2.6
+    model_id: kimi-k2.6
+    effort: medium
+    result_sets: 1
+    score: 24.5
+    provider_config: null
+    provider_note: Supply an OpenAI-compatible endpoint offering this model.
+
+  - id: claude-code-glm-53
+    harness: Claude Code
+    agent: claude-code
+    model: GLM-5.3
+    model_id: glm-5.3
+    effort: high
+    result_sets: 3
+    score: 32.8
+    provider_config: null
+    provider_note: Supply an Anthropic-compatible endpoint offering GLM-5.3.
+
+  - id: claude-code-glm-53-flash
+    harness: Claude Code
+    agent: claude-code
+    model: GLM-5.3-Flash
+    model_id: glm-5.3-flash
+    effort: high
+    result_sets: 1
+    score: 30.5
+    provider_config: null
+    provider_note: Supply an Anthropic-compatible endpoint offering GLM-5.3-Flash.
+
+  - id: claude-code-deepseek-41-flash
+    harness: Claude Code
+    agent: claude-code
+    model: DeepSeek-V4.1-Flash
+    model_id: deepseek-v4.1-flash
+    effort: medium
+    result_sets: 1
+    score: 33.0
+    provider_config: null
+    provider_note: Supply an Anthropic-compatible endpoint offering this model.
+
+  - id: claude-code-kimi-k31-pro
+    harness: Claude Code
+    agent: claude-code
+    model: Kimi K3.1 Pro
+    model_id: kimi-k3.1-pro
+    effort: default
+    result_sets: 1
+    score: 33.5
+    provider_config: null
+    provider_note: Supply an Anthropic-compatible endpoint offering this model.
+
+  - id: open-science-glm-53
+    harness: Open-Science
+    agent: open-science
+    model: GLM-5.3
+    model_id: glm-5.3
+    effort: high
+    result_sets: 1
+    score: 15.0
+    provider_config: null
+    provider_note: External scientific-agent harness; not a Harbor built-in agent.
+
+  - id: evoscientist-glm-53
+    harness: EvoScientist
+    agent: evoscientist
+    model: GLM-5.3
+    model_id: glm-5.3
+    effort: high
+    result_sets: 1
+    score: 29.5
+    provider_config: null
+    provider_note: External scientific-agent harness; not a Harbor built-in agent.

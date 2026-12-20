@@ -1,0 +1,12 @@
+# Codex + Intern InkStone / TokenPlan Responses.
+# TOKENPLAN_API_KEY is mapped to OPENAI_API_KEY by run-agent.sh at runtime.
+model_provider = "tokenplan"
+
+[model_providers.tokenplan]
+name = "Intern InkStone (TokenPlan)"
+base_url = "https://discovery-api.intern-ai.org.cn/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
+
+[features]
+apps = false

@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 7301120,
+  "archive_sha256": "cd3530d91366eced4d43f593bb2558c335103eb0c6663dd366b80c315514f660",
+  "builder": "crop_sequence_eu_lucas_2012_2018.py",
+  "files": [
+    {
+      "bytes": 4762569,
+      "path": "crop_sequence_map.png",
+      "sha256": "df3355f87df24016f59f4c8bda57746d573e87ef7eeb8f14dc2cb0ac575114d9"
+    },
+    {
+      "bytes": 2528433,
+      "path": "crop_sequence_product.csv",
+      "sha256": "f1d1927e9651300cc431913c03a127dee30fa4519f16ec73e49fcf697e1b7bb6"
+    },
+    {
+      "bytes": 609,
+      "path": "process_lucas.py",
+      "sha256": "96c009ad44e9bec354ca54249288a0664a7f75857823aadafb254863fa8bd7da"
+    },
+    {
+      "bytes": 1156,
+      "path": "report.md",
+      "sha256": "a845f91b65951d0ec02cd0b24c6ea3ba9136194dcf691a3cdcf50c95f6aa84d3"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/crop_sequence_eu_lucas_2012_2018"
+}

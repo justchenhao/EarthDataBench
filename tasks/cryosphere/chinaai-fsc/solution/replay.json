@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 58828800,
+  "archive_sha256": "b8e3ba615c1b3cabd28e529b60893ea9827d1f7b10ca6936789e349f96ebd72d",
+  "builder": "chinaai_fsc.py",
+  "files": [
+    {
+      "bytes": 58714820,
+      "path": "chinaai_fsc_predictions.h5",
+      "sha256": "b99a72a95b641ec9433580ff342dfe3aa2bd648d0041d25b281d9f4afe315e2f"
+    },
+    {
+      "bytes": 410,
+      "path": "method_report.md",
+      "sha256": "e14ed4ec688df904317bff2be072c28e4b765ec2671015ec290e8f0c985743d2"
+    },
+    {
+      "bytes": 103226,
+      "path": "representative_fsc.png",
+      "sha256": "36e452c569ae06e9af97c6878b45f37b658e3a0786fceae78fe776d9b4660006"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/chinaai_fsc_v07"
+}

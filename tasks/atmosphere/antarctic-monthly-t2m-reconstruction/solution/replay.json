@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 40826880,
+  "archive_sha256": "4d8d913e97034c731a366b5fc4a59a1ec59fe83fad14193eb4c836903a7470c9",
+  "builder": "antarctic_monthly_t2m_reconstruction.py",
+  "files": [
+    {
+      "bytes": 40770355,
+      "path": "antarctic_t2m_anomaly.nc",
+      "sha256": "2158c38cd312b24c4c20e732543af9425f163f253475f553125be8bf7284a8cc"
+    },
+    {
+      "bytes": 396,
+      "path": "method_report.md",
+      "sha256": "19b55728ff4b793000bde4ac7a8dc8d37825827c2332c2fea86eb048c8829653"
+    },
+    {
+      "bytes": 46138,
+      "path": "representative.png",
+      "sha256": "a592b13e25382f4f594ba668eca24eafe3fa58ba96a618f80d011565facb711a"
+    },
+    {
+      "bytes": 399,
+      "path": "reproduce.py",
+      "sha256": "eadc37a970250356b6179570cbe36c7cab0b676b798ffc759908f58e74c90514"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/antarctic_monthly_t2m_reconstruction"
+}

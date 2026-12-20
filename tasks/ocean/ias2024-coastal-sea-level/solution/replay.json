@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 4106240,
+  "archive_sha256": "d3a1c98ffeb14602a723721a508df1a627e3fddb9468f57a45c3c8047fcc5e54",
+  "builder": "ias2024_coastal_sea_level.py",
+  "files": [
+    {
+      "bytes": 3605839,
+      "path": "monthly_virtual_stations.csv",
+      "sha256": "3c34177214fba2014b0065335f283a47f55ad4bba2d55b0d78ae1104549a984f"
+    },
+    {
+      "bytes": 2225,
+      "path": "report.md",
+      "sha256": "aadb0ef7e037100288bb6889c9ba7365d2b233bbbfdf2c4a43e769f90c887888"
+    },
+    {
+      "bytes": 491775,
+      "path": "representative.png",
+      "sha256": "9b61dc864cceb63250689291627e17000990f4384213ae8abf5eff7e76b698a6"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ocean/ias2024_coastal_sea_level_v04"
+}

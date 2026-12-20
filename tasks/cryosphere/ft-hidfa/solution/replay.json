@@ -1,0 +1,35 @@
+{
+  "archive_bytes": 757760,
+  "archive_sha256": "0e906b3fcfc952fa0496462eb581d6eed5d9cac7cf393fb01b99de518ea1bb31",
+  "builder": "ft_hidfa.py",
+  "files": [
+    {
+      "bytes": 804,
+      "path": "build_product.py",
+      "sha256": "8f35723c3ca356cd144bde59cbfb45ebd641e3d702df9633f8062eb45388db65"
+    },
+    {
+      "bytes": 372005,
+      "path": "ft_20190101.nc",
+      "sha256": "ca7f1ac12503adcee811c7fd343701f002e35d87c084da0056b007c60b593f84"
+    },
+    {
+      "bytes": 372005,
+      "path": "ft_20190701.nc",
+      "sha256": "03aadde6b236c876b8cefd59954594b331c6995bef63cd57f685843daa3bf5f9"
+    },
+    {
+      "bytes": 378,
+      "path": "methodology.md",
+      "sha256": "193ff30a2f4c567cc2855e668636d786e5355076e2f22053a3ebb9954488e19e"
+    },
+    {
+      "bytes": 6839,
+      "path": "representative_ft.png",
+      "sha256": "a26566cb6020a702e817bca65d5eb36c8609288b8186b39371f092fd3e1392b0"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/ft_hidfa_v11"
+}

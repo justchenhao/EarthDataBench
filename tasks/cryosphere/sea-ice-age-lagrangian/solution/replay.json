@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 21698560,
+  "archive_sha256": "873793b5cad9834cfce6eb8f7c93383c64e82345852677abb9a744d1233a5701",
+  "builder": "sea_ice_age_lagrangian.py",
+  "files": [
+    {
+      "bytes": 76,
+      "path": "method_report.md",
+      "sha256": "5eb581de35e1a4da26daf2b0cff8704ca9927f6d47d4a99c6466bbc2cfc1cf24"
+    },
+    {
+      "bytes": 2372,
+      "path": "representative_sea_ice_age.png",
+      "sha256": "16a5fa5df696e3f6a3ff24bc0c2f9f6897f4d31dbec5e1425d768f11ebdd5e30"
+    },
+    {
+      "bytes": 10842905,
+      "path": "sea_ice_age_2020-10-01.nc",
+      "sha256": "dba063adfad68cdc3107a498ffdb27d390ce366305275cd54ac2cf2a222337a6"
+    },
+    {
+      "bytes": 10842905,
+      "path": "sea_ice_age_2021-02-19.nc",
+      "sha256": "316a183d40966f0bb14ed3d83b5e864893ea95630aef6bdb2f2049884d2b912c"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "cryosphere/sea_ice_age_lagrangian_v07"
+}

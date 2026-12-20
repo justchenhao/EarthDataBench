@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 81920,
+  "archive_sha256": "fa451196e661e4541cb1607176073aa4803a01c833ec7a67f4ea65c7bdc16352",
+  "builder": "frednet_gnss_velocity_igs20.py",
+  "files": [
+    {
+      "bytes": 6655,
+      "path": "method.json",
+      "sha256": "14f9b5f8adf6e4d7507e1ac4ff2869641a65b1e3892cf48bca9dda34b0c473e0"
+    },
+    {
+      "bytes": 17279,
+      "path": "solution.py",
+      "sha256": "8a0e565a5886faa39e48676ab3457b9fc14b73eb6cb3c5ed9f634fbd77fc0de2"
+    },
+    {
+      "bytes": 2307,
+      "path": "velocity_estimates.csv",
+      "sha256": "2e3060ed86c0535d3b48423e9c1fe994b02b6005f8d98923aa658cc99d7b3db2"
+    },
+    {
+      "bytes": 48483,
+      "path": "velocity_summary.png",
+      "sha256": "98ec52ddcbeff64660116b2e2c67ba4ad18015230b4e4a6c70fd8cbbc09bd397"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "solid_earth/frednet_gnss_velocity_igs20_v07"
+}

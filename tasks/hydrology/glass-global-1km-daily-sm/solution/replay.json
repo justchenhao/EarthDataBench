@@ -1,0 +1,20 @@
+{
+  "archive_bytes": 19814400,
+  "archive_sha256": "baa5f2eeec7db4c40af6c9770d5a1da9e9abb03e00f94335f3332223b9f10fea",
+  "builder": "glass_global_1km_daily_sm.py",
+  "files": [
+    {
+      "bytes": 65314,
+      "path": "representative_sm.png",
+      "sha256": "22d38e4a93871b155ff3b5612ed21b2b794040813f193b07fe761e192b36aebe"
+    },
+    {
+      "bytes": 19738680,
+      "path": "soil_moisture_predictions.parquet",
+      "sha256": "2b9496028766f50e59f1f30d8bce8a87543fd5fdfcf2ade924888800a640974e"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "hydrology/glass_global_1km_daily_sm_v08"
+}

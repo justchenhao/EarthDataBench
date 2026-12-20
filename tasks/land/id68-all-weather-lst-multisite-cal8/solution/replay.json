@@ -1,0 +1,65 @@
+{
+  "archive_bytes": 17879040,
+  "archive_sha256": "3a5f66938ca6cf4d4aee8cda74f7bea5519529aa8c57bbe89a625da6663d5136",
+  "builder": "id68_all_weather_lst_multisite.py",
+  "files": [
+    {
+      "bytes": 2037887,
+      "path": "daily_mean_lst_20190101_h09v04.tif",
+      "sha256": "32f12116cc44c017f0607f44b3739dfe709b47bf90a7855337b88d2e7d0f5aba"
+    },
+    {
+      "bytes": 2463065,
+      "path": "daily_mean_lst_20190101_h10v05.tif",
+      "sha256": "633c059a0e685cb2a54f33787912eed824355ec7ac4a39af418e3f78fe3edc02"
+    },
+    {
+      "bytes": 1952495,
+      "path": "daily_mean_lst_20190701_h09v04.tif",
+      "sha256": "7a2070baf2a95196423495ec6df615775d0a9640dd61312fccf3c6d303baee66"
+    },
+    {
+      "bytes": 2509451,
+      "path": "daily_mean_lst_20190701_h10v05.tif",
+      "sha256": "d7fb07dd8ff5bdd8238459e7ce918c02070c40ba680d0d358976180f8119d65f"
+    },
+    {
+      "bytes": 1935233,
+      "path": "daily_mean_lst_20200101_h09v04.tif",
+      "sha256": "fe1da0ad91145d9f5e17a23acb8712e633ed64a6c66989e3533f61f0c458d68a"
+    },
+    {
+      "bytes": 2471215,
+      "path": "daily_mean_lst_20200101_h10v05.tif",
+      "sha256": "b12dcb162d22832e83fc823c08e7ff9d1cf9258e034dd4abc1f7ec7b045b0498"
+    },
+    {
+      "bytes": 1952699,
+      "path": "daily_mean_lst_20200701_h09v04.tif",
+      "sha256": "a9f219489d60a520edde192db2f5784058be1cd66ba2683d4bc8eaca3ecab3b7"
+    },
+    {
+      "bytes": 2537485,
+      "path": "daily_mean_lst_20200701_h10v05.tif",
+      "sha256": "c65c73925c50669d88a2bb3833f944be68615cfdf2c08b41a05c9f0040bd35c9"
+    },
+    {
+      "bytes": 528,
+      "path": "process.py",
+      "sha256": "e388fd1aba12354372577420845a5a38623de469b4412e99af7e7b438bb78342"
+    },
+    {
+      "bytes": 648,
+      "path": "report.md",
+      "sha256": "528146c28a3a54fc9e137de8414f0b340b1cbe74282b5d74ab3fb717e4740204"
+    },
+    {
+      "bytes": 4747,
+      "path": "validation_overview.png",
+      "sha256": "4dd31b3e0ab85dc0491229e0c6bcb61249641dea7eaf510fce4319316317ebb9"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "land/id68_all_weather_lst_multisite_cal8_v01"
+}

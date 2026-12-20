@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 102400,
+  "archive_sha256": "c8e1f313218598849b34410e4aa96fb168ae13ab5a9f8fabe350c139ecc07e67",
+  "builder": "germany_nonurban_point_source_nox.py",
+  "files": [
+    {
+      "bytes": 1207,
+      "path": "annual_point_source_nox.csv",
+      "sha256": "40618542d53c93680405631cd864194047b265e60e13490948d43b93d69bf486"
+    },
+    {
+      "bytes": 90131,
+      "path": "annual_point_source_nox.png",
+      "sha256": "06f399a3fdaac7e2dabedd1b60d6d73d15828e26c0803e864076fb8dd799376a"
+    },
+    {
+      "bytes": 1740,
+      "path": "methodology.md",
+      "sha256": "819849592099c413e9b8e44f561243b76cfe5d32f575de70ecf0abc44f83ada9"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/germany_nonurban_point_source_nox"
+}

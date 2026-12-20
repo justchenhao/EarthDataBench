@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 163840,
+  "archive_sha256": "861d0dcf6a197227d80c62d1110796e711e6849fd40a7196035c301b4037b3b3",
+  "builder": "tcsif.py",
+  "files": [
+    {
+      "bytes": 5952,
+      "path": "monthly_tcsif_201507.npz",
+      "sha256": "dfa595564ac583533981089c694bc20accc433d17ce03a42a24563711df9bbc8"
+    },
+    {
+      "bytes": 6699,
+      "path": "processing_report.md",
+      "sha256": "12af064a05ff243d08e8ff9ad9d82d3eaf48de866e0c67af0b079fc870977628"
+    },
+    {
+      "bytes": 100319,
+      "path": "representative_tcsif.png",
+      "sha256": "bf545da7d59a35ffa0b030f0ca0ff6000eb20dcb1875a7f128c8bd2bb8ebfce5"
+    },
+    {
+      "bytes": 44410,
+      "path": "solution.py",
+      "sha256": "de4906036aec997534fff22ebe4604c295d20aeca180df22d8311b49c82a526b"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/tcsif_v15"
+}

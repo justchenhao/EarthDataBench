@@ -1,0 +1,18 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Scientific payloads are downloaded separately from Hugging Face.
+tasks/**/environment/data/
+tasks/**/tests/input/
+tasks/**/tests/expert_product/
+tasks/**/tests/reference/
+tasks/**/solution/author-replay.tar
+
+# Generated validation and agent artifacts.
+local-validation/**/work/
+local-validation/**/jobs/
+local-validation/**/build/
+local-validation/**/runtime-task*/
+local-validation/**/results/

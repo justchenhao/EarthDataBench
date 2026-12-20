@@ -1,0 +1,50 @@
+{
+  "archive_bytes": 14909440,
+  "archive_sha256": "acf1fee2cb9eacdb2ee30887535f074614a8fe14ae97db14204f7ae933552832",
+  "builder": "rea_vegetation_phenology.py",
+  "files": [
+    {
+      "bytes": 81,
+      "path": "processing_report.md",
+      "sha256": "1f4d2c1f09337a17d24074010196732dcb3889909f15193bcbf821569e62fb90"
+    },
+    {
+      "bytes": 1847448,
+      "path": "rea_eos_2001_2020.tif",
+      "sha256": "1c9c8fb8bcfbb2272485e2e803fba330c3df912269a3c0beadd84e9d279d9b62"
+    },
+    {
+      "bytes": 5650618,
+      "path": "rea_eos_uncertainty_2001_2020.tif",
+      "sha256": "c6c69f3d8fae997daabe5dd5d371e744b860a59772e184b261fea3b693b3136e"
+    },
+    {
+      "bytes": 48358,
+      "path": "rea_qflag_2001_2020.tif",
+      "sha256": "1d9659b13e7dbc3bc5db38e2aec3952882920c1c0e71f08f2c68b355117a209e"
+    },
+    {
+      "bytes": 1528292,
+      "path": "rea_sos_2001_2020.tif",
+      "sha256": "7dc27183b0278e431d7647a41b2f7fb945071304d03d4e0515137260f4fb7098"
+    },
+    {
+      "bytes": 5804566,
+      "path": "rea_sos_uncertainty_2001_2020.tif",
+      "sha256": "bf2fd3aa05cc18261e71e53b2829965824a4477d8f26ea86168f82eb23e36fa1"
+    },
+    {
+      "bytes": 15413,
+      "path": "representative_phenology.png",
+      "sha256": "b0af408aed32445b9d9f19c89debf5706a3f5054a6c39d3e82a99313a857248b"
+    },
+    {
+      "bytes": 83,
+      "path": "solution.py",
+      "sha256": "6dc8eff07daf66015df25918d19860cfd981cf242097325317fd13e813579911"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "ecology/rea_vegetation_phenology_v08"
+}

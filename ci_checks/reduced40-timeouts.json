@@ -1,0 +1,162 @@
+{
+  "antarctic-monthly-t2m-reconstruction": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "germany-nonurban-point-source-nox": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "global-daily-xch4": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "global-monthly-cloud-fraction": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "global-station-daily-vis-aod": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "gome2b-monthly-total-ozone": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "india-monthly-pm25": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "antarctic-sea-ice-albedo": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "chinaai-fsc": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "ft-hidfa": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "nh-swe-kuhtai": {
+    "agent": 3600,
+    "verifier": 600
+  },
+  "sea-ice-age-lagrangian": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "tp-glacier-sat-station-correction": {
+    "agent": 5400,
+    "verifier": 600
+  },
+  "beps-global-hourly-flux": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "rea-vegetation-phenology": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "sierra-nevada-eft": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "soc-turnover-time": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "soil-doc-concentration": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "tcsif": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "camele-ivd-et": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "fluxnet2015-et-benchmark": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "glass-global-1km-daily-sm": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "twstore-multidecadal-twsa": {
+    "agent": 7200,
+    "verifier": 600
+  },
+  "visea-nrt-et": {
+    "agent": 5400,
+    "verifier": 600
+  },
+  "crop-sequence-eu-lucas-2012-2018": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "europe-main-fuel-types-2019-main7": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "id68-all-weather-lst-multisite-cal8": {
+    "agent": 48600,
+    "verifier": 600
+  },
+  "id71-coseb-local": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "id72-two-us-region-forest-stand-height": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "nz-beachtopo30-westcoast": {
+    "agent": 14400,
+    "verifier": 600
+  },
+  "atlantic-d13c-dic-gpr": {
+    "agent": 32400,
+    "verifier": 600
+  },
+  "global-dissolved-barium-gpr": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "gobai-o2": {
+    "agent": 43200,
+    "verifier": 600
+  },
+  "ias2024-coastal-sea-level": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "sea-ta-gridded-product": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "cugb2023grad-raw-tensor-reconstruction": {
+    "agent": 10800,
+    "verifier": 600
+  },
+  "frednet-gnss-velocity-igs20": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "geofon-energy-magnitude-catalog": {
+    "agent": 21600,
+    "verifier": 600
+  },
+  "hust-grace2024-paper-evaluation": {
+    "agent": 3600,
+    "verifier": 600
+  },
+  "sdust2023vgga-reconstructed-l10-b5": {
+    "agent": 43200,
+    "verifier": 600
+  }
+}

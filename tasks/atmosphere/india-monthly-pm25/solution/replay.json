@@ -1,0 +1,25 @@
+{
+  "archive_bytes": 6963200,
+  "archive_sha256": "7c53ef0a710e69fd8dbcbd88ad89c34c1a7c7f798a1640c2f48cd9c59b24db91",
+  "builder": "india_monthly_pm25.py",
+  "files": [
+    {
+      "bytes": 335,
+      "path": "method_report.md",
+      "sha256": "84bafdb8f4053aeabb34a6c471ed4209d2d886413e3be076c2c8d4a5182a2792"
+    },
+    {
+      "bytes": 6736304,
+      "path": "pm25_monthly_2022.nc",
+      "sha256": "21e3c18c5b3f90d2d6594e4208b3b49dc8e900e5384642abf9a33df38cfd2f5a"
+    },
+    {
+      "bytes": 215267,
+      "path": "representative.png",
+      "sha256": "eb6d580fbcb591bf79a49c5569eabe469806d2734ecf7a04ac011b6f510ee356"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/india_monthly_pm25"
+}

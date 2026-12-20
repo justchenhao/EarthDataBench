@@ -1,0 +1,20 @@
+{
+  "archive_bytes": 51200,
+  "archive_sha256": "16026e62b75da710f06ce1f6ca8748dee1b2a8a0d6b48c738a3922d91d446ffa",
+  "builder": "global_monthly_cloud_fraction.py",
+  "files": [
+    {
+      "bytes": 44198,
+      "path": "cfc_2010_07.nc",
+      "sha256": "5a854a6128e3bf1e0aede29129f0845b93a19f74b69da9b090df9600136cbdf4"
+    },
+    {
+      "bytes": 187,
+      "path": "report.md",
+      "sha256": "2a29db6f99eeae53bd479dba305a548ada3980af279b8ff664690db2a6739b9a"
+    }
+  ],
+  "kind": "normalized_author_product_replay",
+  "schema_version": "earthdatabench-author-replay.v1",
+  "source_case": "atmosphere/regional_cloud_fraction_v01"
+}
